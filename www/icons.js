@@ -1,0 +1,30 @@
+// bundled vector icons - no emoji, no font dependency
+var ICONS={
+ home:'<polygon points="12,2.5 2.5,11 5,11 5,21 10,21 10,15 14,15 14,21 19,21 19,11 21.5,11"/>',
+ back:'<polygon points="13,4 4,12 13,20 13,15 21,15 21,9 13,9"/>',
+ fwd:'<polygon points="11,4 20,12 11,20 11,15 3,15 3,9 11,9"/>',
+ star:'<polygon points="12,2 14.9,8.6 22,9.4 16.7,14.2 18.2,21.3 12,17.6 5.8,21.3 7.3,14.2 2,9.4 9.1,8.6"/>',
+ speaker:'<polygon points="3,9 7,9 12,4 12,20 7,15 3,15"/><path d="M15.5 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+ eye:'<ellipse cx="12" cy="12" rx="9.5" ry="6"/><circle cx="12" cy="12" r="3.2" fill="#37474f"/>',
+ refresh:'<path d="M12 5a7 7 0 1 1-6.9 8.2" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><polygon points="12,1.5 16.5,6.5 8.5,6.5"/>',
+ pencil:'<polygon points="3,21 4.6,16 16,4.6 19.4,8 8,19.4"/><polygon points="16,4.6 19.4,8 21,6.4 17.6,3"/>',
+ play:'<polygon points="6,4 20,12 6,20"/>',
+ check:'<path d="M4 12.5 L9.5 18 L20 6" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>',
+ eraser:'<rect x="3" y="13" width="18" height="8" rx="3"/><rect x="7" y="3.5" width="14" height="8" rx="3"/>',
+ shuffle:'<path d="M3 7h4l10 10h4M3 17h4L17 7h4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><polygon points="21,4 21,10 15.5,7"/><polygon points="21,14 21,20 15.5,17"/>',
+ target:'<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="12" cy="12" r="4.6" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="12" cy="12" r="1.8"/>',
+ hand:'<path d="M9 21v-9a2 2 0 1 1 4 0v3h.6V8.5a2 2 0 1 1 4 0V17a6 6 0 0 1-6 6z"/>',
+ game:'<rect x="2" y="6.5" width="20" height="12" rx="6"/><rect x="6" y="11" width="5" height="1.8" rx=".9" fill="#fff"/><rect x="7.6" y="9.4" width="1.8" height="5" rx=".9" fill="#fff"/><circle cx="16.5" cy="10.5" r="1.7" fill="#fff"/><circle cx="19" cy="13" r="1.7" fill="#fff"/>',
+ chat:'<path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4V6a2 2 0 0 1 2-2z"/>',
+ medal:'<polygon points="7.5,2 12,9 16.5,2"/><circle cx="12" cy="15" r="6.5"/>',
+ family:'<circle cx="6.5" cy="7.5" r="3.2"/><circle cx="17.5" cy="7.5" r="3.2"/><circle cx="12" cy="17" r="3.2"/><rect x="4.5" y="12" width="4" height="6" rx="1.6"/><rect x="15.5" y="12" width="4" height="6" rx="1.6"/>',
+ sun:'<circle cx="12" cy="12" r="5.4"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M19.4 4.6l-2.1 2.1M6.7 17.3l-2.1 2.1" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>',
+ basket:'<path d="M2.5 9h19l-2.2 11.5H4.7z"/><path d="M8 9a4 4 0 0 1 8 0" fill="none" stroke="currentColor" stroke-width="2.2"/>',
+ palette:'<path d="M12 2.5a9.5 9.5 0 1 0 0 19c1.5 0 2.1-1 2.1-1.9 0-1.4-1.2-1.6-1.2-2.9 0-1 .8-1.9 1.9-1.9h2.1A4.5 4.5 0 0 0 21.5 10C21.5 5.6 17.2 2.5 12 2.5z" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="7.8" cy="9.2" r="1.5"/><circle cx="12" cy="6.9" r="1.5"/><circle cx="16.1" cy="9.2" r="1.5"/>',
+ boy:'<circle cx="12" cy="7" r="4.2"/><path d="M3.5 21.5a8.5 8.5 0 0 1 17 0z"/>',
+ girl:'<circle cx="12" cy="7.5" r="4.2"/><path d="M3.5 21.5a8.5 8.5 0 0 1 17 0z"/><path d="M7.4 5.4a4.8 4.8 0 0 1 9.2 0z"/>',
+ trophy:'<path d="M7 3.5h10V9a5 5 0 0 1-10 0z"/><rect x="10.6" y="13.6" width="2.8" height="4"/><rect x="7" y="17.6" width="10" height="3.2" rx="1.2"/>',
+ book:'<path d="M3 4.5h7a2.5 2.5 0 0 1 2 1 2.5 2.5 0 0 1 2-1h7v14h-7a2.5 2.5 0 0 0-2 1 2.5 2.5 0 0 0-2-1H3z"/>',
+ clock:'<circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 6.5V12l4 2.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>'
+};
+function ico(n,size,color){var p=ICONS[n]||'';return '<svg viewBox="0 0 24 24" width="'+size+'" height="'+size+'" fill="'+(color||'#fff')+'" style="color:'+(color||'#fff')+';vertical-align:-.15em;flex:0 0 auto">'+p+'</svg>'}
